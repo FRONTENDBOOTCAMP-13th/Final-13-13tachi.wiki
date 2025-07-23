@@ -55,6 +55,65 @@
 
 ## 🖥️ 서비스 소개
 [배포 링크](https://)
+
+<br/>
+
+## 📌 스크럼/회의록
+<table>
+  <tr>
+    <td>
+      <table  cellpadding="5" cellspacing="0">
+        <caption><b>2025년 7월</b></caption>
+        <tr>
+          <th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th>
+        </tr>
+        <tr>
+          <td></td><td></td><td><a href="https://notion.so/July1">1</a></td><td><a href="https://notion.so/July2">2</a></td><td><a href="https://notion.so/July3">3</a></td><td><a href="https://notion.so/July4">4</a></td><td><a href="https://notion.so/July5">5</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/July6">6</a></td><td><a href="https://notion.so/July7">7</a></td><td><a href="https://notion.so/July8">8</a></td><td><a href="https://notion.so/July9">9</a></td><td><a href="https://notion.so/July10">10</a></td><td><a href="https://notion.so/July11">11</a></td><td><a href="https://notion.so/July12">12</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/July13">13</a></td><td><a href="https://notion.so/July14">14</a></td><td><a href="https://notion.so/July15">15</a></td><td><a href="https://notion.so/July16">16</a></td><td><a href="https://notion.so/July17">17</a></td><td><a href="https://notion.so/July18">18</a></td><td><a href="https://notion.so/July19">19</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/July20">20</a></td><td><a href="https://notion.so/July21">21</a></td><td><a href="https://notion.so/July22">22</a></td><td><a href="https://notion.so/July23">23</a></td><td><a href="https://notion.so/July24">24</a></td><td><a href="https://notion.so/July25">25</a></td><td><a href="https://notion.so/July26">26</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/July27">27</a></td><td><a href="https://notion.so/July28">28</a></td><td><a href="https://notion.so/July29">29</a></td><td><a href="https://notion.so/July30">30</a></td><td><a href="https://notion.so/July31">31</a></td><td></td><td></td>
+        </tr>
+      </table>
+    </td>
+    <td style="width: 50px;"></td> <!-- 간격 -->
+    <td>
+      <table cellpadding="5" cellspacing="0">
+        <caption><b>2025년 8월</b></caption>
+        <tr>
+          <th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th>
+        </tr>
+        <tr>
+          <td></td><td></td><td></td><td></td><td></td><td><a href="https://notion.so/Aug1">1</a></td><td><a href="https://notion.so/Aug2">2</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/Aug3">3</a></td><td><a href="https://notion.so/Aug4">4</a></td><td><a href="https://notion.so/Aug5">5</a></td><td><a href="https://notion.so/Aug6">6</a></td><td><a href="https://notion.so/Aug7">7</a></td><td><a href="https://notion.so/Aug8">8</a></td><td><a href="https://notion.so/Aug9">9</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/Aug10">10</a></td><td><a href="https://notion.so/Aug11">11</a></td><td><a href="https://notion.so/Aug12">12</a></td><td><a href="https://notion.so/Aug13">13</a></td><td><a href="https://notion.so/Aug14">14</a></td><td><a href="https://notion.so/Aug15">15</a></td><td><a href="https://notion.so/Aug16">16</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/Aug17">17</a></td><td><a href="https://notion.so/Aug18">18</a></td><td><a href="https://notion.so/Aug19">19</a></td><td><a href="https://notion.so/Aug20">20</a></td><td><a href="https://notion.so/Aug21">21</a></td><td><a href="https://notion.so/Aug22">22</a></td><td><a href="https://notion.so/Aug23">23</a></td>
+        </tr>
+        <tr>
+          <td><a href="https://notion.so/Aug24">24</a></td><td><a href="https://notion.so/Aug25">25</a></td><td><a href="https://notion.so/Aug26">26</a></td><td><a href="https://notion.so/Aug27">27</a></td><td><a href="https://notion.so/Aug28">28</a></td><td><a href="https://notion.so/Aug29">29</a></td><td><a href="https://notion.so/Aug30">30</a></td>
+        </tr>
+        <tr>
+         <td></td><td></td><td></td><td></td><td></td><td></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
 <br/>
 
 ## 📂 프로젝트 폴더 구조
