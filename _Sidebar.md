@@ -2,7 +2,7 @@
 
 <img width="275" height="186" alt="13131313" src="https://github.com/user-attachments/assets/ee229b6a-6910-4704-959d-f264afae8479" />
 
-## 개발일정
+[개발일정](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A0%95)
 ## 컨벤션
 ## 스크럼/회의록
 ## 링크 모음
