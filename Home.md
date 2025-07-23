@@ -1,1 +1,6 @@
-Welcome to the Final-13-13tachi wiki!
+# UgVeg : 흙내음 상점
+
+## 기획 의도 
+## 팀원소개
+## 서비스 소개
+## 프로젝트 폴더 구조
