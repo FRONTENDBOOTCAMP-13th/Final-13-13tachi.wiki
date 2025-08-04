@@ -1,7 +1,7 @@
 #  UgVeg : 흙내음 상점 
 <br/>
 
-![메인](https://github.com/user-attachments/assets/caa60fcf-c712-427c-84be-8bd626855a63)
+![메인](https://github.com/user-attachments/assets/3f5c18fb-ee20-4b5a-9220-e2c89101880f)
 
 
 
