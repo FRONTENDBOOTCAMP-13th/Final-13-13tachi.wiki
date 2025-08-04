@@ -1,6 +1,6 @@
 # ⭐13tachi⭐
 
-<img width="275" height="181" alt="찐2" src="https://github.com/user-attachments/assets/63a82af9-ce5a-4548-802e-2cc1fb64510a" />
+<img width="275" height="181" alt="찐2" src="https://github.com/user-attachments/assets/d15619a2-e62e-4689-80c9-bd62abdb75b1" />
 
 ### 팀 규칙 
 - 🎙️ 스크럼 - 오전 9:00, 오후 5:30 
