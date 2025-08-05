@@ -7,7 +7,6 @@
 
 
 
-![메인](https://github.com/user-attachments/assets/3f5c18fb-ee20-4b5a-9220-e2c89101880f)
 <h3><b>못난이 농산물의 든든한 응원군, UgVeg🍀</b></h3>
 
 
