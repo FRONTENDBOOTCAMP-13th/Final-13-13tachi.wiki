@@ -5,6 +5,7 @@
  **그 농산물로 만든 레시피를 함께 나누는 커뮤니티 기반 쇼핑 플랫폼**
 <br/>
 
+![main](https://github.com/user-attachments/assets/6a61582b-6bed-412f-86b6-8673817c1877)
 
 
 <h3><b>못난이 농산물의 든든한 응원군, UgVeg🍀</b></h3>
