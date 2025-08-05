@@ -133,28 +133,29 @@
 ## 📁 프로젝트 폴더 구조
 
 ```
-├── app/                                # 🌐 Next.js 페이지 라우팅
-│   ├── user/                           # 🙋‍♂️ 사용자 관련
-│   │   ├── signup/                     # ✍️ 회원가입 페이지
-│   │   ├── socialedit/                 # 🔧 소셜 계정 정보 수정
-│   │   ├── login/                      # 🔑 로그인 페이지
-│   │   └── edit/                       # 🛠️ 사용자 정보 수정
-│   ├── mypage/                         # 👤 마이페이지
-│   │   ├── order/                      # 📦 주문 내역
-│   │   ├── recipe/                     # 🍽️ 나의 레시피
-│   │   ├── shopping/                   # 🧾 쇼핑 활동
-│   │   ├── user/                       # 🙋‍♀️ 마이프로필
-│   │   └── wish/                       # 💖 찜한 목록
-│   ├── about/                          # ℹ️ 흙내음 상점 소개
-│   ├── cart/                           # 🛒 장바구니
-│   ├── complete/                       # ✅ 주문 완료 페이지
-│   ├── order/                          # 📋 주문 작성
-│   ├── recipe/                         # 🥗 전체 레시피
-│   ├── shopping/                       # 🛍️ 쇼핑 페이지
-│   └── loading.tsx                    # ⏳ 페이지 전역 로딩 스피너
-├── components/                         # 🧩 재사용 UI 컴포넌트
-├── data/                               # 📦 더미 데이터 or API fetch
-├── types/                              # 🔠 타입 정의 (TypeScript)
-├── zustand/                            # ⚡ 상태 관리 (Zustand)
-└── auth.ts                             # 🔐 Auth.js 설정 파일
+├── 🌐 app/                                
+│   ├── 🙋‍♂️ user/                           
+│   │   ├── ✍️ signup/                     
+│   │   ├── 🔧 socialedit/                 
+│   │   ├── 🔑 login/                      
+│   │   └── 🛠️ edit/                       
+│   ├── 👤 mypage/                         
+│   │   ├── 📦 order/                      
+│   │   ├── 🍽️ recipe/                     
+│   │   ├── 🧾 shopping/                   
+│   │   ├── 🙋‍♀️ user/                       
+│   │   └── 💖 wish/                       
+│   ├── ℹ️ about/                          
+│   ├── 🛒 cart/                           
+│   ├── ✅ complete/                       
+│   ├── 📋 order/                          
+│   ├── 🥗 recipe/                         
+│   ├── 🛍️ shopping/                       
+│   └── ⏳ loading.tsx                    
+├── 🧩 components/                         
+├── 📦 data/                               
+├── 🔠 types/                              
+├── ⚡ zustand/                            
+└── 🔐 auth.ts                             
+
 ```
