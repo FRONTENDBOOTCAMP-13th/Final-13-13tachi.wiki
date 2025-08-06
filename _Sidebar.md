@@ -76,22 +76,16 @@ https://ugveg.vercel.app/)
 ## [🧑‍💻 팀원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 ## [📅 개발과정](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)
 ## 📚 컨벤션
-| 이모지 | 유형         | 
-|--------|--------------|
-| ✨     | feat         | 
-| 🐛     | fix          | 
-| 📝     | docs         |
-| ♻️     | refactor     | 
-| 💄     | design       | 
-| 💄     | style        | 
-| 💡     | comment      |
-| ✅     | test         | 
-| ✏️     | rename       | 
-| 🔥     | remove       | 
-| 🔀     | merge        | 
-| 🔧     | build        | 
-| 🎉     | init         | 
-| 🚀     | deploy       | 
+
+| 이모지 | 태그         |         |        |
+|--------|--------------|--------|--------------|
+| ✨     | feat         | ✅     | test         |
+| 🐛     | fix          | 📝     | docs         |
+| ♻️     | refactor     | 💄     | design       |
+| 💄     | style        | 💡     | comment      |
+| ✏️     | rename       | 🔥     | remove       |
+| 🔀     | merge        | 🔧     | build        |
+| 🎉     | init         | 🚀     | deploy       |
 
 
 
