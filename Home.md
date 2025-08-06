@@ -67,6 +67,10 @@
 </div>
 <br />
 
+## 🔄 워크플로우
+
+![ㅇㅇ](https://github.com/user-attachments/assets/6c0439e9-1ccb-416b-9cf1-45b52206c2c7)
+
 
 ## 📁 프로젝트 폴더 구조
 
