@@ -15,6 +15,8 @@ https://ugveg.vercel.app/)
 - 🤿 잠수 금지
 - ❔ 모르는거 꼭 바로 물어보기 
 - 👋 생색 내기! 칭찬해주기!
+
+### 회의록/데일리 스크럼
 <table>
   <tr>
     <td>
@@ -73,7 +75,23 @@ https://ugveg.vercel.app/)
 ## [🚀 프로젝트](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
 ## [🧑‍💻 팀원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
 ## [📅 개발과정](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)
-## [📚 컨벤션](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95#-%EC%BB%A8%EB%B2%A4%EC%85%98)
+## 📚 컨벤션
+| 이모지 | 유형         | 
+|--------|--------------|
+| ✨     | feat         | 
+| 🐛     | fix          | 
+| 📝     | docs         |
+| ♻️     | refactor     | 
+| 💄     | design       | 
+| 💄     | style        | 
+| 💡     | comment      |
+| ✅     | test         | 
+| ✏️     | rename       | 
+| 🔥     | remove       | 
+| 🔀     | merge        | 
+| 🔧     | build        | 
+| 🎉     | init         | 
+| 🚀     | deploy       | 
 
 
 
