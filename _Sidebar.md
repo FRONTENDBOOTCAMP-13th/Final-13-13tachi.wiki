@@ -2,8 +2,12 @@
 
 <img width="275" height="181" alt="찐2" src="https://github.com/user-attachments/assets/d15619a2-e62e-4689-80c9-bd62abdb75b1" />
 
-[♥UgVeG바로가기♥](
+<div align="center">
+  
+[♥배포주소♥](
 https://ugveg.vercel.app/)
+
+</div>
 
 ### 팀 규칙 
 - 🎙️ 스크럼 - 오전 9:00, 오후 5:30 
