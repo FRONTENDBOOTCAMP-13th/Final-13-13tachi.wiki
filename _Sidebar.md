@@ -72,12 +72,9 @@ https://ugveg.vercel.app/)
   </tr>
 </table>
 
-## [🚀 프로젝트](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
-## [🧑‍💻 팀원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
-## [📅 개발과정](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)
 ## 📚 컨벤션
 
-| 이모지 | 태그         |         |        |
+|  |        |         |        |
 |--------|--------------|--------|--------------|
 | ✨     | feat         | ✅     | test         |
 | 🐛     | fix          | 📝     | docs         |
@@ -86,6 +83,11 @@ https://ugveg.vercel.app/)
 | ✏️     | rename       | 🔥     | remove       |
 | 🔀     | merge        | 🔧     | build        |
 | 🎉     | init         | 🚀     | deploy       |
+
+## [🚀 프로젝트](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8)
+## [🧑‍💻 팀원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+## [📅 개발과정](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95)
+
 
 
 
