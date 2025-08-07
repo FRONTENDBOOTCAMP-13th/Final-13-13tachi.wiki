@@ -90,6 +90,9 @@ https://ugveg.vercel.app/)
 - [주요 기능](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#-%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)
 
 - [트러블슈팅](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)
+
+- [챌린지](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8#-%EC%B1%8C%EB%A6%B0%EC%A7%80)
+
 ## 🧑‍💻 팀원 소개
 - [팀원 소개](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C#-13tachi-%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C-)
 
