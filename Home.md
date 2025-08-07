@@ -69,7 +69,8 @@
 
 ## 🔄 워크플로우
 
-![ㅇㅇ](https://github.com/user-attachments/assets/6c0439e9-1ccb-416b-9cf1-45b52206c2c7)
+![ㅇㅇ](https://github.com/user-attachments/assets/3e016d0c-5375-49e5-934e-a85c0bd5bfae)
+
 
 
 ## 📁 프로젝트 폴더 구조
